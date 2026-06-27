@@ -1,0 +1,65 @@
+# Secrets - 包含敏感信息，不能上传
+.env
+.env.*.local
+*.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+.npm-cache/
+frontend/dist/
+frontend/node_modules/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.err
+*.err.log
+*.out
+playwright-report/
+test-results/
+screenshots/
+.bash.exe.stackdump
+.brainstorm-server.err
+.brainstorm-server.out
+.backend-server.err
+
+# Playwright MCP
+.playwright-mcp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database and data files
+data/chroma_db/
+*.sqlite3
+backend/data/projects.json
+backend/data/projects.json.tmp
+
+# Project specific
+.agents/
+.superpowers/
+link/
+rag/*.docx

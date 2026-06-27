@@ -1,0 +1,14 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlalchemy==2.0.40
+pydantic-settings==2.9.1
+langgraph==0.4.5
+langchain-openai==0.3.17
+rank-bm25==0.2.2
+python-multipart==0.0.20
+pytest==8.3.5
+httpx==0.28.1
+chromadb>=0.4.0
+openai>=1.0.0
+defusedxml>=0.7.1
+

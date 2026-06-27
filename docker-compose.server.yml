@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: sqlite:////data/petcare.db
+      CORS_ORIGINS: http://8.148.183.30:8081
+    volumes:
+      - petcare-data:/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:8101:80"
+    restart: unless-stopped
+
+volumes:
+  petcare-data:
